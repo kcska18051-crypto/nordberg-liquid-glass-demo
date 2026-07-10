@@ -25,6 +25,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Validate static site
+        run: |
+          node tests/validate-page.mjs
+          node --check js/script.js
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
