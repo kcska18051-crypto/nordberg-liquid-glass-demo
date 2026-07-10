@@ -47,7 +47,7 @@ button { cursor: pointer; }
   letter-spacing: .14em;
   text-transform: uppercase;
 }
-h1, h2 { margin: 0; font-family: "Unbounded", "Onest", sans-serif; letter-spacing: -.035em; }
+h1, h2 { margin: 0; font-family: "Unbounded", "Onest", sans-serif; letter-spacing: -.035em; text-wrap: balance; }
 h1 { font-size: clamp(2.15rem, 4.4vw, 4.9rem); line-height: 1.02; }
 h2 { font-size: clamp(1.7rem, 3vw, 3.1rem); line-height: 1.08; }
 .button {
@@ -169,6 +169,7 @@ section { padding: 84px 0; }
 
 @media (max-width: 560px) {
   :root { --radius-hero: 20px; }
+  h2 { font-size: 1.5rem; }
   .container { width: min(calc(100% - 40px), var(--container)); }
   .hero { padding-top: 18px; }
   .hero-copy { margin-bottom: -22px; padding: 24px 20px; }
@@ -177,6 +178,10 @@ section { padding: 84px 0; }
   .proof-grid, .process-list { grid-template-columns: 1fr; }
   .product-rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .product-card { flex: 0 0 min(84vw, 310px); scroll-snap-align: start; }
+}
+
+@media (max-width: 340px) {
+  h2 { font-size: 1.375rem; text-wrap: pretty; }
 }
 
 @media (prefers-reduced-motion: reduce) {

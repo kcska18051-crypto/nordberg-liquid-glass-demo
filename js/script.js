@@ -3,7 +3,9 @@ const header = document.querySelector('[data-header]');
 const menu = document.querySelector('[data-menu]');
 const menuOpen = document.querySelector('[data-menu-open]');
 const menuClose = document.querySelectorAll('[data-menu-close]');
+const menuPanelClose = menu?.querySelector('.mobile-drawer__panel [data-menu-close]');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let menuFocusTimer;
 
 function updateHeader() {
   header?.classList.toggle('is-scrolled', window.scrollY > 12);
@@ -11,10 +13,14 @@ function updateHeader() {
 
 function setMenuOpen(isOpen) {
   if (!menu) return;
+  const wasOpen = menu.classList.contains('is-open');
+  window.clearTimeout(menuFocusTimer);
   menu.classList.toggle('is-open', isOpen);
   menu.setAttribute('aria-hidden', String(!isOpen));
   menuOpen?.setAttribute('aria-expanded', String(isOpen));
   body.classList.toggle('menu-open', isOpen);
+  if (isOpen) menuFocusTimer = window.setTimeout(() => menuPanelClose?.focus(), 200);
+  if (!isOpen && wasOpen) menuOpen?.focus();
 }
 
 menuOpen?.setAttribute('aria-expanded', 'false');
