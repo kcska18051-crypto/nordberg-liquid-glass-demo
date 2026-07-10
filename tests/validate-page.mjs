@@ -26,6 +26,13 @@ requireFile('images/logo-nordberg.png');
 requireFile('images/hero-service-glass.webp');
 requireText(html, 'images/hero-service-glass.webp', 'new hero image reference');
 
+for (const token of ['--ice:', '--surface:', '--ink:', '--brand:', '--cyan:', '--steel:', '--radius-hero: 24px']) {
+  requireText(css, token, `CSS token ${token}`);
+}
+requireText(css, '@supports not ((backdrop-filter', 'glass fallback');
+requireText(css, '@media (prefers-reduced-motion: reduce)', 'reduced motion media query');
+requireText(css, 'min-height: 44px', 'mobile touch target');
+
 for (const id of ['solutions', 'equipment', 'estimate', 'process', 'video', 'proof', 'contacts']) {
   requireText(html, `id="${id}"`, `section #${id}`);
 }
