@@ -52,6 +52,11 @@ for (const [selector, display] of [
 requireCssDeclarations('.button--primary', ['background: var(--brand-dark)'], 'primary action contrast');
 requireCssDeclarations('.estimate-options button[aria-pressed="true"]', ['background: var(--brand-dark)'], 'selected estimate contrast');
 requireCssDeclarations('.button:focus-visible, button:focus-visible, a:focus-visible', ['outline: 3px solid var(--brand-dark)'], 'focus contrast');
+for (const selector of ['.eyebrow', '.solution-grid article > span', '.product-card .sku']) {
+  requireCssDeclarations(selector, ['color: var(--brand-dark)'], `small text contrast ${selector}`);
+}
+requireCssDeclarations('.brand', ['display: inline-flex', 'min-height: 44px', 'align-items: center'], 'header logo touch target');
+requireCssDeclarations('.desktop-nav a, .header-phone', ['display: inline-flex', 'min-height: 44px', 'align-items: center'], 'header text touch targets');
 
 for (const id of ['solutions', 'equipment', 'estimate', 'process', 'video', 'proof', 'contacts']) {
   requireText(html, `id="${id}"`, `section #${id}`);
