@@ -23,6 +23,8 @@ requireText(css, ':root', 'CSS token layer');
 requireText(css, 'prefers-reduced-motion', 'reduced motion rules');
 requireText(script, 'IntersectionObserver', 'scroll reveal behavior');
 requireFile('images/logo-nordberg.png');
+requireFile('images/hero-service-glass.webp');
+requireText(html, 'images/hero-service-glass.webp', 'new hero image reference');
 
 for (const id of ['solutions', 'equipment', 'estimate', 'process', 'video', 'proof', 'contacts']) {
   requireText(html, `id="${id}"`, `section #${id}`);
