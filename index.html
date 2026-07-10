@@ -19,9 +19,9 @@
   <title>Nordberg - оборудование для автосервиса</title>
 </head>
 <body>
-<header class="site-header glass" data-header>
+<header class="site-header glass" data-header data-page-content>
   <div class="container header-inner">
-    <button class="menu-button" type="button" aria-label="Открыть меню" data-menu-open>
+    <button class="menu-button" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" data-menu-open>
       <span></span><span></span><span></span>
     </button>
     <a class="brand" href="#top" aria-label="Nordberg — главная">
@@ -38,9 +38,10 @@
   </div>
 </header>
 
-<div class="mobile-drawer" data-menu aria-hidden="true">
-  <button class="mobile-drawer__backdrop" type="button" aria-label="Закрыть меню" data-menu-close></button>
+<div class="mobile-drawer" id="mobile-menu" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title" data-menu aria-hidden="true">
+  <button class="mobile-drawer__backdrop" type="button" tabindex="-1" aria-label="Закрыть меню" data-menu-close></button>
   <nav class="mobile-drawer__panel" aria-label="Мобильная навигация">
+    <h2 class="visually-hidden" id="mobile-menu-title">Навигация по странице</h2>
     <button class="menu-close" type="button" data-menu-close>Закрыть</button>
     <a href="#solutions">Решения</a>
     <a href="#equipment">Оборудование</a>
@@ -50,7 +51,7 @@
   </nav>
 </div>
 
-<main id="top">
+<main id="top" data-page-content>
   <section class="hero section-reveal" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div class="hero-copy glass">
@@ -111,6 +112,19 @@
           <div class="product-card__body"><span class="sku">NP16130</span><h3>Пневмогайковёрт 3/4″, 1300 Н·м</h3><p>Инструмент для нагруженных крепёжных операций.</p><strong>18 174 ₽</strong><span class="stock">В наличии</span><a href="#estimate">Подробнее о модели</a></div>
         </article>
       </div>
+      <article class="equipment-combination glass" data-equipment-combination>
+        <div class="equipment-combination__intro">
+          <p class="eyebrow">Готовая связка для сервисного поста</p>
+          <h3>Подъёмник + компрессор + пневмоинструмент</h3>
+          <p>Совместимый комплект для базовых слесарных работ: инженер уточнит нагрузку, электропитание и разводку воздуха под ваше помещение.</p>
+        </div>
+        <ul class="equipment-combination__list" aria-label="Состав комплекта">
+          <li><span>N4120A-4T</span><strong>Подъёмник 4 т</strong></li>
+          <li><span>NC100/360</span><strong>Компрессор</strong></li>
+          <li><span>NP16130</span><strong>Пневмогайковёрт</strong></li>
+        </ul>
+        <a class="button button--primary" href="#estimate">Рассчитать комплект</a>
+      </article>
     </div>
   </section>
 

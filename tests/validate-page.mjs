@@ -28,6 +28,9 @@ function requireCssDeclarations(selector, declarations, label) {
 
 requireText(html, '<main', 'semantic main landmark');
 requireText(html, 'data-menu-open', 'mobile menu trigger');
+requireText(html, 'role="dialog"', 'mobile menu dialog role');
+requireText(html, 'aria-modal="true"', 'mobile menu modal semantics');
+requireText(html, 'data-page-content', 'page content inert targets');
 requireText(css, ':root', 'CSS token layer');
 requireText(css, 'prefers-reduced-motion', 'reduced motion rules');
 requireText(script, 'IntersectionObserver', 'scroll reveal behavior');
@@ -44,6 +47,8 @@ for (const token of ['--ice:', '--surface:', '--ink:', '--brand:', '--cyan:', '-
 requireText(css, '@supports not ((backdrop-filter', 'glass fallback');
 requireText(css, '@media (prefers-reduced-motion: reduce)', 'reduced motion media query');
 requireText(css, 'min-height: 44px', 'mobile touch target');
+requireText(css, 'scroll-padding-top: 92px', 'sticky header anchor offset');
+if (css.includes('--radius-hero: 20px')) failures.push('hero radius must remain 24px on mobile');
 
 for (const [selector, display] of [
   ['.solution-grid a', 'display: inline-flex'],
@@ -67,7 +72,12 @@ for (const id of ['solutions', 'equipment', 'estimate', 'process', 'video', 'pro
 requireText(html, 'Оснастим автосервис под ключ', 'outcome-led hero');
 requireText(html, 'Получить расчёт', 'primary conversion copy');
 requireText(html, 'data-estimate-panel', 'demonstration estimate panel');
+requireText(html, 'data-equipment-combination', 'ready equipment combination');
 requireText(html, 'Смотреть каталог', 'secondary catalog action');
+
+for (const marker of ['getFocusableMenuItems', "event.key === 'Tab'", 'previouslyFocusedElement', '.inert = isOpen']) {
+  requireText(script, marker, `modal menu behavior ${marker}`);
+}
 
 if (failures.length) {
   console.error(failures.map((item) => `FAIL: ${item}`).join('\n'));
