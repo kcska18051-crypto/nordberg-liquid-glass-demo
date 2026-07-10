@@ -31,6 +31,9 @@ requireText(html, 'data-menu-open', 'mobile menu trigger');
 requireText(css, ':root', 'CSS token layer');
 requireText(css, 'prefers-reduced-motion', 'reduced motion rules');
 requireText(script, 'IntersectionObserver', 'scroll reveal behavior');
+for (const marker of ['setMenuOpen', 'setupReveals', 'estimateMessages', 'aria-pressed']) {
+  requireText(script, marker, `script marker ${marker}`);
+}
 requireFile('images/logo-nordberg.png');
 requireFile('images/hero-service-glass.webp');
 requireText(html, 'images/hero-service-glass.webp', 'new hero image reference');
