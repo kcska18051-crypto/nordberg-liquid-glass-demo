@@ -27,10 +27,10 @@ requireFile('images/logo-nordberg.png');
 for (const id of ['solutions', 'equipment', 'estimate', 'process', 'video', 'proof', 'contacts']) {
   requireText(html, `id="${id}"`, `section #${id}`);
 }
-requireText(html, 'РћСЃРЅР°СЃС‚РёРј Р°РІС‚РѕСЃРµСЂРІРёСЃ РїРѕРґ РєР»СЋС‡', 'outcome-led hero');
-requireText(html, 'РџРѕР»СѓС‡РёС‚СЊ СЂР°СЃС‡С‘С‚', 'primary conversion copy');
+requireText(html, 'Оснастим автосервис под ключ', 'outcome-led hero');
+requireText(html, 'Получить расчёт', 'primary conversion copy');
 requireText(html, 'data-estimate-panel', 'demonstration estimate panel');
-requireText(html, 'РЎРјРѕС‚СЂРµС‚СЊ РєР°С‚Р°Р»РѕРі', 'secondary catalog action');
+requireText(html, 'Смотреть каталог', 'secondary catalog action');
 
 if (failures.length) {
   console.error(failures.map((item) => `FAIL: ${item}`).join('\n'));
