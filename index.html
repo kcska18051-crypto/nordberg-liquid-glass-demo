@@ -19,528 +19,156 @@
   <title>Nordberg - оборудование для автосервиса</title>
 </head>
 <body>
-  <header class="site-header" data-header>
-    <!-- Верхняя строка шапки -->
-    <div class="header-top">
-      <div class="container header-top__inner">
-        <button class="location-button" type="button" aria-label="Выбрать город">
-          <span class="location-button__pin" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="22" height="22" focusable="false">
-              <path d="M5 11.2 19 5l-5.9 14-2.1-6.1-6-1.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-          </span>
-          Москва
-        </button>
-        <nav class="top-nav" aria-label="Меню первого уровня">
-          <a href="#about">О компании <span></span></a>
-          <a href="#blog">Блог</a>
-          <a href="/delivery/">Доставка и оплата <span></span></a>
-          <a href="/service/">Услуги <span></span></a>
-          <a href="#contacts">Контакты</a>
-        </nav>
-        <div class="header-top__contacts">
-          <a class="header-phone" href="tel:+78003010674">8 800 301 0674</a>
-          <a class="callback-link" href="#contacts">Заказать звонок</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Основная строка шапки -->
-    <div class="header-main">
-      <div class="container header-main__inner">
-        <button class="icon-button header-burger" type="button" aria-label="Открыть меню" data-menu-open>
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <a class="logo logo--figma" href="/" aria-label="Nordberg - главная">
-          <img src="images/logo-nordberg.png" alt="Nordberg">
-          <span>market</span>
-        </a>
-        <div class="header-slogan">Лучшее оборудование<br>для вашего успеха</div>
-        <a class="catalog-button catalog-button--sticky" href="#offers"><span></span>Каталог</a>
-        <form class="search-form" action="/search/" method="get">
-          <label class="visually-hidden" for="site-search">Поиск по сайту</label>
-          <input id="site-search" type="search" name="q" placeholder="Найти">
-          <button class="search-form__catalog" type="button">Каталог <span></span></button>
-          <button class="search-form__submit" type="submit" aria-label="Найти"></button>
-        </form>
-        <div class="header-actions" aria-label="Пользовательские действия">
-          <button class="header-action" type="button" aria-label="Войти">
-            <span class="header-action__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg>
-            </span>
-            <span>Войти</span>
-          </button>
-          <button class="header-action" type="button" aria-label="Сравнение">
-            <span class="header-action__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 7h8M4 12h8M4 17h8M17 5v14M14 16h6"/></svg>
-            </span>
-            <span>Сравнение</span>
-          </button>
-          <button class="header-action" type="button" aria-label="Избранное">
-            <span class="header-action__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M20.2 8.6c0 5-8.2 9.7-8.2 9.7S3.8 13.6 3.8 8.6A4.3 4.3 0 0 1 12 6.7a4.3 4.3 0 0 1 8.2 1.9Z"/></svg>
-            </span>
-            <span>Избранное</span>
-          </button>
-          <button class="header-action" type="button" aria-label="Корзина">
-            <span class="header-action__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M7.2 8.5h9.6l-.7 10.2H7.9L7.2 8.5Z"/><path d="M9.2 8.5a2.8 2.8 0 0 1 5.6 0"/></svg>
-            </span>
-            <span>Корзина</span>
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Строка каталога и быстрых ссылок -->
-    <div class="header-catalog">
-      <div class="container header-catalog__inner">
-        <a class="catalog-button" href="#offers"><span></span>Каталог</a>
-        <nav class="quick-links" aria-label="Избранные подкатегории">
-          <a href="#offers">Подъемники</a>
-          <a href="#offers">Шиномонтажные станки</a>
-          <a href="#offers">Прессы гидравлические</a>
-          <a href="#offers">Гайковерты</a>
-          <a href="#offers">Компрессоры</a>
-        </nav>
-      </div>
-    </div>
-  </header>
-
-  <!-- Мобильное меню -->
-  <div class="mobile-panel" data-menu>
-    <div class="mobile-panel__backdrop" data-menu-close></div>
-    <aside class="mobile-panel__content" aria-label="Мобильное меню">
-      <div class="mobile-panel__head">
-        <img src="images/logo-nordberg.png" alt="Nordberg">
-        <button class="icon-button" type="button" aria-label="Закрыть меню" data-menu-close>×</button>
-      </div>
-      <form class="mobile-search" action="/search/" method="get">
-        <input type="search" name="q" placeholder="Поиск">
-        <button type="submit">Найти</button>
-      </form>
-      <a class="ask-link" href="/contacts/">Ask a Question</a>
-      <nav class="mobile-nav" aria-label="Разделы сайта">
-        <a href="#offers">Каталог</a>
-        <a href="#offers">Лучшие предложения</a>
-        <a href="#features">Преимущества</a>
-        <a href="#video">Видео</a>
-        <a href="#about">О компании</a>
-        <a href="#blog">Блог</a>
-        <a href="#contacts">Контакты</a>
-      </nav>
-      <div class="mobile-contacts">
-        <a href="tel:+78005505350">8 (800) 550-53-50</a>
-        <a href="mailto:info@nordberg.ru">info@nordberg.ru</a>
-        <span>Москва, Киевское ш., БП «Румянцево», корпус В, офис 615 «В»</span>
-      </div>
-    </aside>
+<header class="site-header glass" data-header>
+  <div class="container header-inner">
+    <button class="menu-button" type="button" aria-label="РћС‚РєСЂС‹С‚СЊ РјРµРЅСЋ" data-menu-open>
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="#top" aria-label="Nordberg вЂ” РіР»Р°РІРЅР°СЏ">
+      <img src="images/logo-nordberg.png" alt="Nordberg">
+    </a>
+    <nav class="desktop-nav" aria-label="РћСЃРЅРѕРІРЅР°СЏ РЅР°РІРёРіР°С†РёСЏ">
+      <a href="#solutions">Р РµС€РµРЅРёСЏ</a>
+      <a href="#equipment">РћР±РѕСЂСѓРґРѕРІР°РЅРёРµ</a>
+      <a href="#process">РљР°Рє СЂР°Р±РѕС‚Р°РµРј</a>
+      <a href="#proof">Рћ Р±СЂРµРЅРґРµ</a>
+    </nav>
+    <a class="header-phone" href="tel:+78003010674">8 800 301 0674</a>
+    <a class="button button--primary header-cta" href="#estimate">РџРѕР»СѓС‡РёС‚СЊ СЂР°СЃС‡С‘С‚</a>
   </div>
+</header>
 
-  <main>
-    <!-- Группа баннеров -->
-    <section class="hero section-reveal" aria-label="Главные баннеры">
-      <div class="container hero__grid">
-        <div class="hero-slider" data-slider>
-          <article class="hero-slide hero-slide--image-bg is-active">
-            <div class="hero-slide__content">
-              <h1>Гайковерты</h1>
-              <div class="hero-slide__actions">
-                <a class="button button--primary" href="#offers">Перейти в каталог</a>
-              </div>
-            </div>
-            <img class="hero-slide__image" src="images/hero-service-generated.png" alt="Оборудование для автосервиса Nordberg">
-          </article>
-          <article class="hero-slide">
-            <div class="hero-slide__content">
-              <h2>Компрессоры</h2>
-              <div class="hero-slide__actions">
-                <a class="button button--primary" href="#offers">Перейти в каталог</a>
-              </div>
-            </div>
-            <img class="hero-slide__image" src="images/product-compressor-ncp100.jpg" alt="Компрессор Nordberg">
-          </article>
-          <div class="slider-controls" aria-label="Управление баннером">
-            <button type="button" data-slide-prev aria-label="Предыдущий баннер">‹</button>
-            <button type="button" data-slide-next aria-label="Следующий баннер">›</button>
-          </div>
-        </div>
+<div class="mobile-drawer" data-menu aria-hidden="true">
+  <button class="mobile-drawer__backdrop" type="button" aria-label="Р—Р°РєСЂС‹С‚СЊ РјРµРЅСЋ" data-menu-close></button>
+  <nav class="mobile-drawer__panel" aria-label="РњРѕР±РёР»СЊРЅР°СЏ РЅР°РІРёРіР°С†РёСЏ">
+    <button class="menu-close" type="button" data-menu-close>Р—Р°РєСЂС‹С‚СЊ</button>
+    <a href="#solutions">Р РµС€РµРЅРёСЏ</a>
+    <a href="#equipment">РћР±РѕСЂСѓРґРѕРІР°РЅРёРµ</a>
+    <a href="#process">РљР°Рє СЂР°Р±РѕС‚Р°РµРј</a>
+    <a href="#proof">Рћ Р±СЂРµРЅРґРµ</a>
+    <a class="button button--primary" href="#estimate">РџРѕР»СѓС‡РёС‚СЊ СЂР°СЃС‡С‘С‚</a>
+  </nav>
+</div>
 
-        <nav class="hero-categories" aria-label="Популярные разделы">
-          <a href="#offers"><img src="images/preview-paint.png" alt="">Окрасочное (Покрасочное) оборудование</a>
-          <a href="#offers"><img src="images/preview-body.png" alt="">Оборудование для кузовного ремонта</a>
-          <a href="#offers"><img src="images/preview-tire.png" alt="">Шиномонтажное оборудование</a>
-          <a href="#offers"><img src="images/preview-garage.png" alt="">Гаражное оборудование</a>
-          <a href="#offers"><img src="images/preview-alignment.png" alt="">Стенды развал-схождения</a>
-          <a href="#offers"><img src="images/preview-tools.png" alt="">Инструменты для автосервиса</a>
-          <a href="#offers"><img src="images/preview-moto.png" alt="">Мото оборудование</a>
-          <a href="#offers"><img src="images/category-two-post.png" alt="">Весь каталог</a>
-        </nav>
-      </div>
-    </section>
-
-    <!-- Лучшие предложения -->
-    <section class="offers section-reveal" id="offers">
-      <div class="container">
-        <div class="section-head section-head--figma">
-          <h2>Лучшие предложения</h2>
-          <a class="section-arrow" href="/catalog/" aria-label="В каталог">›</a>
-        </div>
-        <div class="products-grid mobile-swipe" data-scroll-track="offers">
-          <article class="product-card">
-            <div class="product-card__badges"><span>Хит</span><span>Новинка</span></div>
-            <button class="product-card__tool" type="button" aria-label="Добавить N4120A-4T в избранное">♡</button>
-            <img src="images/product-lift-n4120a.jpg" alt="Nordberg N4120A-4T">
-            <div class="product-card__body">
-              <strong class="product-price">199 080 ₽</strong>
-              <h3>N4120A-4T</h3>
-              <p>Двухстоечный подъемник 4 т</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <div class="product-card__badges"><span>Новинка</span></div>
-            <button class="product-card__tool" type="button" aria-label="Добавить N4121H-4T в избранное">♡</button>
-            <img src="images/product-lift-n4121h.jpg" alt="Nordberg N4121H-4T">
-            <div class="product-card__body">
-              <strong class="product-price">206 527 ₽</strong>
-              <h3>N4121H-4T</h3>
-              <p>Двухстоечный подъемник 380В</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <div class="product-card__badges"><span>Хит</span><span>Новинка</span></div>
-            <button class="product-card__tool" type="button" aria-label="Добавить N35100 в избранное">♡</button>
-            <img src="images/product-n3620.jpg" alt="Nordberg N35100">
-            <div class="product-card__body">
-              <strong class="product-price">924 662 ₽</strong>
-              <h3>N35100</h3>
-              <p>Гидравлический пресс</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <div class="product-card__badges"><span>Хит</span></div>
-            <button class="product-card__tool" type="button" aria-label="Добавить NC100/360 в избранное">♡</button>
-            <img src="images/product-compressor-nc100.jpg" alt="Nordberg NC100/360">
-            <div class="product-card__body">
-              <strong class="product-price">62 172 ₽</strong>
-              <h3>NC100/360</h3>
-              <p>Поршневой ременный компрессор</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <div class="product-card__badges"><span>Хит</span></div>
-            <button class="product-card__tool" type="button" aria-label="Добавить NP18360 в избранное">♡</button>
-            <img src="images/hero-wrench.jpg" alt="Nordberg NP18360">
-            <div class="product-card__body">
-              <strong class="product-price">93 548 ₽</strong>
-              <h3>NP18360</h3>
-              <p>Пневмогайковерт ударный 1&quot;, 3600нм</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <div class="product-card__badges"><span>Новинка</span></div>
-            <button class="product-card__tool" type="button" aria-label="Добавить NP16130 в избранное">♡</button>
-            <img src="images/product-wrench-np16130.jpg" alt="Nordberg NP16130">
-            <div class="product-card__body">
-              <strong class="product-price">18 174 ₽</strong>
-              <h3>NP16130</h3>
-              <p>Пневмогайковерт ударный 3/4&quot;, 1300нм</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <button class="product-card__tool" type="button" aria-label="Добавить NP14085 в избранное">♡</button>
-            <img src="images/product-wrench-np14085.jpg" alt="Nordberg NP14085">
-            <div class="product-card__body">
-              <strong class="product-price">10 010 ₽</strong>
-              <h3>NP14085</h3>
-              <p>Пневмогайковерт ударный 1/2&quot;, 850нм</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <button class="product-card__tool" type="button" aria-label="Добавить N3520 в избранное">♡</button>
-            <img src="images/product-n3520.jpg" alt="Nordberg N3520">
-            <div class="product-card__body">
-              <strong class="product-price">32 778 ₽</strong>
-              <h3>N3520</h3>
-              <p>Гидравлический пресс 20 т</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <button class="product-card__tool" type="button" aria-label="Добавить NCP300/690 в избранное">♡</button>
-            <img src="images/product-compressor-ncp100.jpg" alt="Nordberg NCP300/690">
-            <div class="product-card__body">
-              <strong class="product-price">131 390 ₽</strong>
-              <h3>NCP300/690</h3>
-              <p>Поршневой компрессор для автосервиса</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <button class="product-card__tool" type="button" aria-label="Добавить NCE100 в избранное">♡</button>
-            <img src="images/product-compressor-nc100.jpg" alt="Nordberg NCE100">
-            <div class="product-card__body">
-              <strong class="product-price">47 574 ₽</strong>
-              <h3>NCE100/360</h3>
-              <p>Компрессор поршневой с ременной передачей</p>
-              <span class="stock">В наличии</span>
-              <div class="product-card__bottom">
-                <button class="button button--small" type="button">В корзину</button>
-                <button class="compare-button" type="button" aria-label="В избранное">♡</button>
-                <button class="compare-button" type="button" aria-label="В сравнение">☷+</button>
-              </div>
-            </div>
-          </article>
-        </div>
-        <div class="mobile-scrollbar" data-scrollbar="offers" aria-hidden="true"><span></span></div>
-      </div>
-    </section>
-
-    <!-- Фичеры -->
-    <section class="features section-reveal" id="features">
-      <div class="container features__grid mobile-swipe" data-scroll-track="features">
-        <div class="feature-item">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 40 40"><path d="M8 31 30 9"/><path d="M15 9h15v15"/></svg>
-          </span>
-          <div>
-            <strong>Быстрая доставка</strong>
-            <p>Бережно доставляем товары по России за 24 часа</p>
-          </div>
-        </div>
-        <div class="feature-item">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 40 40"><path d="M11 18a9 9 0 0 1 18 0"/><path d="M8 19h6v10H8z"/><path d="M26 19h6v10h-6z"/><path d="M20 31h7"/></svg>
-          </span>
-          <div>
-            <strong>Клиентский сервис</strong>
-            <p>Отвечаем на вопросы покупателей в течение 10 мин.</p>
-          </div>
-        </div>
-        <div class="feature-item">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 40 40"><path d="M10 30 30 10"/><circle cx="12" cy="12" r="4"/><circle cx="28" cy="28" r="4"/></svg>
-          </span>
-          <div>
-            <strong>Бонусы за покупки</strong>
-            <p>Дарим подарки и скидки до 70% всем покупателям</p>
-          </div>
-        </div>
-        <div class="feature-item">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 40 40"><path d="M13 7h11a7 7 0 0 1 0 14H13"/><path d="M13 7v26"/><path d="M9 21h16"/><path d="M9 27h14"/></svg>
-          </span>
-          <div>
-            <strong>Доступные цены</strong>
-            <p>Работаем напрямую с ведущими производителями</p>
-          </div>
+<main id="top">
+  <section class="hero section-reveal" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy glass">
+        <p class="eyebrow">РРЅР¶РµРЅРµСЂРЅРѕРµ РѕСЃРЅР°С‰РµРЅРёРµ РЎРўРћ</p>
+        <h1 id="hero-title">РћСЃРЅР°СЃС‚РёРј Р°РІС‚РѕСЃРµСЂРІРёСЃ РїРѕРґ РєР»СЋС‡ вЂ” РѕС‚ РїСЂРѕРµРєС‚Р° РґРѕ Р·Р°РїСѓСЃРєР°</h1>
+        <p class="hero-lead">РџРѕРґР±РµСЂС‘Рј РѕР±РѕСЂСѓРґРѕРІР°РЅРёРµ РїРѕРґ РїР»РѕС‰Р°РґСЊ, РїРѕС‚РѕРє Р°РІС‚РѕРјРѕР±РёР»РµР№ Рё Р±СЋРґР¶РµС‚. Р’С‹ РїРѕР»СѓС‡РёС‚Рµ РїРѕРЅСЏС‚РЅС‹Р№ РєРѕРјРїР»РµРєС‚ Р±РµР· РЅРµСЃРѕРІРјРµСЃС‚РёРјС‹С… РїРѕР·РёС†РёР№ Рё Р»РёС€РЅРёС… Р·Р°С‚СЂР°С‚.</p>
+        <div class="hero-actions">
+          <a class="button button--primary" href="#estimate" data-scroll-to-estimate>РџРѕР»СѓС‡РёС‚СЊ СЂР°СЃС‡С‘С‚ РѕСЃРЅР°С‰РµРЅРёСЏ</a>
+          <a class="button button--secondary" href="#equipment">РЎРјРѕС‚СЂРµС‚СЊ РєР°С‚Р°Р»РѕРі</a>
         </div>
       </div>
-      <div class="container">
-        <div class="mobile-scrollbar mobile-scrollbar--features" data-scrollbar="features" aria-hidden="true"><span></span></div>
-      </div>
-    </section>
-
-    <!-- Узкий баннер -->
-    <section class="narrow-banner section-reveal">
-      <div class="container narrow-banner__inner">
-        <div>
-          <span class="eyebrow">Профессиональная линейка</span>
-          <h2>Оснащайте рабочие зоны комплексно: подъем, диагностика,<br>компрессоры и инструмент.</h2>
-        </div>
-        <a class="button button--light" href="#contacts">Получить консультацию</a>
-      </div>
-    </section>
-
-    <!-- Статистика -->
-    <section class="stats-strip section-reveal" aria-label="Nordberg в цифрах">
-      <div class="container stats-strip__grid">
-        <div class="stats-card">
-          <strong data-count-to="24" data-count-suffix=" ч">24 ч</strong>
-          <span>бережная доставка по России</span>
-        </div>
-        <div class="stats-card">
-          <strong data-count-to="10" data-count-suffix=" мин">10 мин</strong>
-          <span>среднее время ответа специалиста</span>
-        </div>
-        <div class="stats-card">
-          <strong data-count-to="70" data-count-suffix="%">70%</strong>
-          <span>скидки и бонусы для покупателей</span>
-        </div>
-        <div class="stats-card">
-          <strong data-count-to="8800" data-count-format="compact">8 800</strong>
-          <span>бесплатная линия поддержки</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Видео -->
-    <section class="video-section section-reveal" id="video">
-      <div class="container">
-        <div class="section-head section-head--left">
-          <h3>Видеообзоры оборудования</h3>
-        </div>
-        <div class="video-grid">
-          <a class="video-card" href="https://www.youtube.com/c/AUTOSERVICEVIDEO" target="_blank" rel="noopener">
-            <span class="play-button"></span>
-            <img src="images/product-lift-n4121h.jpg" alt="Видеообзор подъемника Nordberg">
-            <strong>Обзор двухстоечного подъемника NORDBERG</strong>
-          </a>
-          <a class="video-card" href="https://www.youtube.com/c/AUTOSERVICEVIDEO" target="_blank" rel="noopener">
-            <span class="play-button"></span>
-            <img src="images/hero-wrench.jpg" alt="Видеообзор гайковерта Nordberg">
-            <strong>Аккумуляторный и пневматический инструмент</strong>
-          </a>
-          <a class="video-card" href="https://www.youtube.com/c/AUTOSERVICEVIDEO" target="_blank" rel="noopener">
-            <span class="play-button"></span>
-            <img src="images/product-compressor-nc100.jpg" alt="Видеообзор компрессора Nordberg">
-            <strong>Компрессоры для автосервиса и гаража</strong>
-          </a>
-          <a class="video-card" href="https://www.youtube.com/c/AUTOSERVICEVIDEO" target="_blank" rel="noopener">
-            <span class="play-button"></span>
-            <img src="images/product-n3520.jpg" alt="Видеообзор пресса Nordberg">
-            <strong>Гидравлическое оборудование в работе</strong>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- О компании -->
-    <section class="about section-reveal" id="about">
-      <div class="container about__grid">
-        <div class="about__text">
-          <span class="eyebrow">О компании</span>
-          <h2>Nordberg - один из лидеров рынка оборудования для автотехцентров</h2>
-          <p>Компания Nordberg одна из первых в России всерьез взялась за насыщение рынка качественным оборудованием для автотехцентров. На данный момент Nordberg - это бренд автосервисного оборудования, который является одним из лидеров в своей области.</p>
-          <p>Продукция производится на заводах Китая и Тайваня, имеет международные и ЕАС сертификаты качества. Регулярные улучшения повышают надежность, производительность и эргономичность оборудования.</p>
-          <a class="button button--primary" href="/about/">Подробнее</a>
-        </div>
-        <div class="about__media">
-          <img src="images/product-compressor-ncp100.jpg" alt="Оборудование Nordberg">
-        </div>
-      </div>
-    </section>
-
-    <!-- Блог -->
-    <section class="blog section-reveal" id="blog">
-      <div class="container">
-        <div class="section-head section-head--left">
-          <h3>Блог</h3>
-          <a href="/news/">Все новости</a>
-        </div>
-        <div class="blog-grid">
-          <article class="blog-card">
-            <img src="images/product-compressor-nc100.jpg" alt="Новая линейка компрессоров Nordberg">
-            <div>
-              <time datetime="2022-03-01">01.03.2022</time>
-              <h3>Новинки: компрессоры поршневые с ременной передачей серии NCP</h3>
-              <a href="/news/">Читать</a>
-            </div>
-          </article>
-          <article class="blog-card">
-            <img src="images/product-lift-n4121h.jpg" alt="Видеообзор Nordberg">
-            <div>
-              <time datetime="2022-03-02">02.03.2022</time>
-              <h3>Видео: обзор ямного канавного подъемника NORDBERG N501T</h3>
-              <a href="/news/">Читать</a>
-            </div>
-          </article>
-          <article class="blog-card">
-            <img src="images/product-n3520.jpg" alt="Гидравлическое оборудование Nordberg">
-            <div>
-              <time datetime="2022-02-07">07.02.2022</time>
-              <h3>Новинки: профессиональный аккумуляторный инструмент NORDBERG</h3>
-              <a href="/news/">Читать</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Подвал -->
-  <footer class="site-footer" id="contacts">
-    <div class="container footer-layout">
-      <nav class="footer-nav" aria-label="Нижнее меню">
-        <a href="/catalog/">Каталог</a>
-        <a href="/about/">О компании</a>
-        <a href="/news/">Новости</a>
-        <a href="/warranty/">Гарантия</a>
-        <a href="/blog/">Блог</a>
-        <a href="/delivery/">Доставка</a>
-        <a href="/payment/">Оплата</a>
-        <a href="/credit/">Кредит</a>
-        <a href="/leasing/">Лизинг</a>
-        <a href="/service/">Услуги</a>
-        <a href="/contacts/">Контакты</a>
-      </nav>
-      <div class="footer-contacts">
-        <a href="tel:+78003010674">8 800 301 0674</a>
-        <a href="mailto:info@nordberg-market.ru">info@nordberg-market.ru</a>
-        <address>г. Ярославль, Проспект Октября, д.93</address>
-      </div>
-      <div class="footer-meta">
-        <a href="/privacy/">Конфиденциальность</a>
-        <a href="/offer/">Оферта</a>
-        <span class="footer-developer">разработано в <a href="https://redstar.agency/" target="_blank" rel="noopener"><span></span>Редстар</a></span>
+      <div class="hero-media">
+        <img src="images/hero-service-generated.png" alt="РџСЂРѕС„РµСЃСЃРёРѕРЅР°Р»СЊРЅРѕ РѕСЃРЅР°С‰С‘РЅРЅР°СЏ Р·РѕРЅР° Р°РІС‚РѕСЃРµСЂРІРёСЃР° Nordberg">
       </div>
     </div>
-  </footer>
+  </section>
 
+  <section class="proof-strip section-reveal" aria-label="РџСЂРµРёРјСѓС‰РµСЃС‚РІР°">
+    <div class="container proof-grid">
+      <article><strong>24 С‡Р°СЃР°</strong><span>Р±РµСЂРµР¶РЅР°СЏ РґРѕСЃС‚Р°РІРєР° РїРѕ Р РѕСЃСЃРёРё</span></article>
+      <article><strong>10 РјРёРЅСѓС‚</strong><span>СЃСЂРµРґРЅРµРµ РІСЂРµРјСЏ РѕС‚РІРµС‚Р° СЃРїРµС†РёР°Р»РёСЃС‚Р°</span></article>
+      <article><strong>Р•РђРЎ</strong><span>СЃРµСЂС‚РёС„РёС†РёСЂРѕРІР°РЅРЅРѕРµ РѕР±РѕСЂСѓРґРѕРІР°РЅРёРµ</span></article>
+      <article><strong>8 800</strong><span>Р±РµСЃРїР»Р°С‚РЅР°СЏ Р»РёРЅРёСЏ РїРѕРґРґРµСЂР¶РєРё</span></article>
+    </div>
+  </section>
+
+  <section class="solutions section-reveal" id="solutions">
+    <div class="container">
+      <p class="eyebrow">Р РµС€РµРЅРёСЏ РїРѕРґ Р·Р°РґР°С‡Сѓ</p>
+      <h2>РќРµ РѕС‚РґРµР»СЊРЅС‹Рµ СЃС‚Р°РЅРєРё вЂ” РіРѕС‚РѕРІР°СЏ СЂР°Р±РѕС‡Р°СЏ СЃРёСЃС‚РµРјР°</h2>
+      <div class="solution-grid">
+        <article><span>01</span><h3>РћС‚РєСЂС‹С‚СЊ Р°РІС‚РѕСЃРµСЂРІРёСЃ</h3><p>РЎРѕР±РµСЂС‘Рј Р±Р°Р·РѕРІС‹Р№ РєРѕРјРїР»РµРєС‚ РїРѕРґ РїР»Р°РЅРёСЂРѕРІРєСѓ Рё СЃС‚Р°СЂС‚РѕРІС‹Р№ Р±СЋРґР¶РµС‚.</p><a href="#estimate">Р Р°СЃСЃС‡РёС‚Р°С‚СЊ Р·Р°РїСѓСЃРє</a></article>
+        <article><span>02</span><h3>Р Р°СЃС€РёСЂРёС‚СЊ РєРѕР»РёС‡РµСЃС‚РІРѕ РїРѕСЃС‚РѕРІ</h3><p>РџРѕРґР±РµСЂС‘Рј РѕР±РѕСЂСѓРґРѕРІР°РЅРёРµ РїРѕРґ С‚РµРєСѓС‰РёР№ РїРѕС‚РѕРє Рё СЃРІРѕР±РѕРґРЅС‹Рµ Р·РѕРЅС‹.</p><a href="#estimate">Р Р°СЃСЃС‡РёС‚Р°С‚СЊ СЂР°СЃС€РёСЂРµРЅРёРµ</a></article>
+        <article><span>03</span><h3>РћР±РЅРѕРІРёС‚СЊ РѕР±РѕСЂСѓРґРѕРІР°РЅРёРµ</h3><p>РџРѕРјРѕР¶РµРј Р·Р°РјРµРЅРёС‚СЊ РёР·РЅРѕС€РµРЅРЅС‹Рµ РїРѕР·РёС†РёРё Р±РµР· РѕСЃС‚Р°РЅРѕРІРєРё РєР»СЋС‡РµРІС‹С… РїСЂРѕС†РµСЃСЃРѕРІ.</p><a href="#estimate">РџРѕРґРѕР±СЂР°С‚СЊ Р·Р°РјРµРЅСѓ</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="equipment section-reveal" id="equipment">
+    <div class="container">
+      <p class="eyebrow">РџРѕРїСѓР»СЏСЂРЅРѕРµ РѕР±РѕСЂСѓРґРѕРІР°РЅРёРµ</p>
+      <h2>РџСЂРѕРІРµСЂРµРЅРЅС‹Рµ РїРѕР·РёС†РёРё РґР»СЏ РµР¶РµРґРЅРµРІРЅРѕР№ РЅР°РіСЂСѓР·РєРё</h2>
+      <div class="product-rail" data-scroll-track="products">
+        <article class="product-card">
+          <img src="images/product-lift-n4120a.jpg" alt="Р”РІСѓС…СЃС‚РѕРµС‡РЅС‹Р№ РїРѕРґСЉС‘РјРЅРёРє Nordberg N4120A-4T">
+          <div class="product-card__body"><span class="sku">N4120A-4T</span><h3>Р”РІСѓС…СЃС‚РѕРµС‡РЅС‹Р№ РїРѕРґСЉС‘РјРЅРёРє 4 С‚</h3><p>Р”Р»СЏ СЂРµРіСѓР»СЏСЂРЅРѕР№ Р·Р°РіСЂСѓР·РєРё СЃРµСЂРІРёСЃРЅРѕРіРѕ РїРѕСЃС‚Р°.</p><strong>199 080 в‚Ѕ</strong><span class="stock">Р’ РЅР°Р»РёС‡РёРё</span><a href="#estimate">РџРѕРґСЂРѕР±РЅРµРµ Рѕ РјРѕРґРµР»Рё</a></div>
+        </article>
+        <article class="product-card">
+          <img src="images/product-lift-n4121h.jpg" alt="Р”РІСѓС…СЃС‚РѕРµС‡РЅС‹Р№ РїРѕРґСЉС‘РјРЅРёРє Nordberg N4121H-4T">
+          <div class="product-card__body"><span class="sku">N4121H-4T</span><h3>Р”РІСѓС…СЃС‚РѕРµС‡РЅС‹Р№ РїРѕРґСЉС‘РјРЅРёРє 380 Р’</h3><p>РџСЂРѕС„РµСЃСЃРёРѕРЅР°Р»СЊРЅРѕРµ СЂРµС€РµРЅРёРµ РґР»СЏ РёРЅС‚РµРЅСЃРёРІРЅРѕР№ СЂР°Р±РѕС‚С‹.</p><strong>206 527 в‚Ѕ</strong><span class="stock">Р’ РЅР°Р»РёС‡РёРё</span><a href="#estimate">РџРѕРґСЂРѕР±РЅРµРµ Рѕ РјРѕРґРµР»Рё</a></div>
+        </article>
+        <article class="product-card">
+          <img src="images/product-compressor-nc100.jpg" alt="РљРѕРјРїСЂРµСЃСЃРѕСЂ Nordberg NC100/360">
+          <div class="product-card__body"><span class="sku">NC100/360</span><h3>РџРѕСЂС€РЅРµРІРѕР№ СЂРµРјРµРЅРЅРѕР№ РєРѕРјРїСЂРµСЃСЃРѕСЂ</h3><p>РЎС‚Р°Р±РёР»СЊРЅР°СЏ РїРѕРґР°С‡Р° РІРѕР·РґСѓС…Р° РґР»СЏ СЂР°Р±РѕС‡РёС… Р·РѕРЅ.</p><strong>62 172 в‚Ѕ</strong><span class="stock">Р’ РЅР°Р»РёС‡РёРё</span><a href="#estimate">РџРѕРґСЂРѕР±РЅРµРµ Рѕ РјРѕРґРµР»Рё</a></div>
+        </article>
+        <article class="product-card">
+          <img src="images/product-wrench-np16130.jpg" alt="РџРЅРµРІРјРѕРіР°Р№РєРѕРІС‘СЂС‚ Nordberg NP16130">
+          <div class="product-card__body"><span class="sku">NP16130</span><h3>РџРЅРµРІРјРѕРіР°Р№РєРѕРІС‘СЂС‚ 3/4вЂі, 1300 РќВ·Рј</h3><p>РРЅСЃС‚СЂСѓРјРµРЅС‚ РґР»СЏ РЅР°РіСЂСѓР¶РµРЅРЅС‹С… РєСЂРµРїС‘Р¶РЅС‹С… РѕРїРµСЂР°С†РёР№.</p><strong>18 174 в‚Ѕ</strong><span class="stock">Р’ РЅР°Р»РёС‡РёРё</span><a href="#estimate">РџРѕРґСЂРѕР±РЅРµРµ Рѕ РјРѕРґРµР»Рё</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="estimate section-reveal" id="estimate" data-estimate-panel>
+    <div class="container estimate-shell glass">
+      <div>
+        <p class="eyebrow">Р”РµРјРѕРЅСЃС‚СЂР°С†РёРѕРЅРЅС‹Р№ СЂР°СЃС‡С‘С‚</p>
+        <h2>Р§С‚Рѕ РёРЅР¶РµРЅРµСЂ СѓС‡С‚С‘С‚ РїСЂРё РїРѕРґР±РѕСЂРµ</h2>
+        <p>РџР»РѕС‰Р°РґСЊ, СЃРїРµС†РёР°Р»РёР·Р°С†РёСЋ, РєРѕР»РёС‡РµСЃС‚РІРѕ РїРѕСЃС‚РѕРІ, РЅР°РіСЂСѓР·РєСѓ Рё РґРѕСЃС‚СѓРїРЅС‹Р№ Р±СЋРґР¶РµС‚.</p>
+      </div>
+      <div class="estimate-options" role="group" aria-label="РўРёРї Р·Р°РґР°С‡Рё">
+        <button type="button" data-estimate-choice="launch">РћС‚РєСЂС‹С‚РёРµ РЎРўРћ</button>
+        <button type="button" data-estimate-choice="expand">Р Р°СЃС€РёСЂРµРЅРёРµ</button>
+        <button type="button" data-estimate-choice="replace">РћР±РЅРѕРІР»РµРЅРёРµ</button>
+      </div>
+      <p class="estimate-result" aria-live="polite" data-estimate-result>Р’С‹Р±РµСЂРёС‚Рµ Р·Р°РґР°С‡Сѓ вЂ” РїРѕРєР°Р¶РµРј СЃРѕСЃС‚Р°РІ СЂР°СЃС‡С‘С‚Р°.</p>
+    </div>
+  </section>
+
+  <section class="process section-reveal" id="process">
+    <div class="container">
+      <p class="eyebrow">РљР°Рє РїСЂРѕС…РѕРґРёС‚ РїРѕРґР±РѕСЂ</p>
+      <h2>РћС‚ Р·Р°РґР°С‡Рё РґРѕ РіРѕС‚РѕРІРѕР№ СЂР°Р±РѕС‡РµР№ Р·РѕРЅС‹</h2>
+      <ol class="process-list">
+        <li><strong>Р Р°Р·Р±РёСЂР°РµРј Р·Р°РґР°С‡Сѓ</strong><span>Р¤РёРєСЃРёСЂСѓРµРј РїР»РѕС‰Р°РґСЊ, РїРѕС‚РѕРє Рё СЃРїРµС†РёР°Р»РёР·Р°С†РёСЋ.</span></li>
+        <li><strong>РЎРѕР±РёСЂР°РµРј РєРѕРјРїР»РµРєС‚</strong><span>РџСЂРѕРІРµСЂСЏРµРј СЃРѕРІРјРµСЃС‚РёРјРѕСЃС‚СЊ Рё РЅР°РіСЂСѓР·РєСѓ.</span></li>
+        <li><strong>РџР»Р°РЅРёСЂСѓРµРј РїРѕСЃС‚Р°РІРєСѓ</strong><span>РЎРѕРіР»Р°СЃСѓРµРј РѕС‡РµСЂС‘РґРЅРѕСЃС‚СЊ Рё СЃСЂРѕРєРё.</span></li>
+        <li><strong>РџРѕРґРґРµСЂР¶РёРІР°РµРј Р·Р°РїСѓСЃРє</strong><span>РћСЃС‚Р°С‘РјСЃСЏ РЅР° СЃРІСЏР·Рё РїРѕСЃР»Рµ РїРѕСЃС‚Р°РІРєРё.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="video-section section-reveal" id="video">
+    <div class="container">
+      <p class="eyebrow">РћР±РѕСЂСѓРґРѕРІР°РЅРёРµ РІ СЂР°Р±РѕС‚Рµ</p>
+      <h2>РџРѕСЃРјРѕС‚СЂРёС‚Рµ РЅР° РєР»СЋС‡РµРІС‹Рµ РјРѕРґРµР»Рё РґРѕ РІС‹Р±РѕСЂР°</h2>
+      <div class="video-grid">
+        <a class="video-card" href="https://www.youtube.com/c/AUTOSERVICEVIDEO"><img src="images/product-lift-n4120a.jpg" alt="Р’РёРґРµРѕРѕР±Р·РѕСЂ РґРІСѓС…СЃС‚РѕРµС‡РЅРѕРіРѕ РїРѕРґСЉС‘РјРЅРёРєР° Nordberg"><span>Р”РІСѓС…СЃС‚РѕРµС‡РЅС‹Рµ РїРѕРґСЉС‘РјРЅРёРєРё</span></a>
+        <a class="video-card" href="https://www.youtube.com/c/AUTOSERVICEVIDEO"><img src="images/product-wrench-np16130.jpg" alt="Р’РёРґРµРѕРѕР±Р·РѕСЂ РїРЅРµРІРјР°С‚РёС‡РµСЃРєРѕРіРѕ РёРЅСЃС‚СЂСѓРјРµРЅС‚Р° Nordberg"><span>РџРЅРµРІРјР°С‚РёС‡РµСЃРєРёР№ РёРЅСЃС‚СЂСѓРјРµРЅС‚</span></a>
+        <a class="video-card" href="https://www.youtube.com/c/AUTOSERVICEVIDEO"><img src="images/product-compressor-nc100.jpg" alt="Р’РёРґРµРѕРѕР±Р·РѕСЂ РєРѕРјРїСЂРµСЃСЃРѕСЂРѕРІ Nordberg"><span>РљРѕРјРїСЂРµСЃСЃРѕСЂС‹ РґР»СЏ СЃРµСЂРІРёСЃР°</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof section-reveal" id="proof">
+    <div class="container proof-layout">
+      <div><p class="eyebrow">Nordberg</p><h2>РћР±РѕСЂСѓРґРѕРІР°РЅРёРµ РґР»СЏ С‚РµС…, РєС‚Рѕ РѕС‚РІРµС‡Р°РµС‚ Р·Р° СЂРµР·СѓР»СЊС‚Р°С‚</h2></div>
+      <div><p>РџСЂРѕРґСѓРєС†РёСЏ РїСЂРѕРёР·РІРѕРґРёС‚СЃСЏ РЅР° Р·Р°РІРѕРґР°С… РљРёС‚Р°СЏ Рё РўР°Р№РІР°РЅСЏ Рё РёРјРµРµС‚ РјРµР¶РґСѓРЅР°СЂРѕРґРЅС‹Рµ Рё Р•РђРЎ СЃРµСЂС‚РёС„РёРєР°С‚С‹ РєР°С‡РµСЃС‚РІР°.</p><p>Р РµРіСѓР»СЏСЂРЅС‹Рµ СѓР»СѓС‡С€РµРЅРёСЏ РїРѕРІС‹С€Р°СЋС‚ РЅР°РґС‘Р¶РЅРѕСЃС‚СЊ, РїСЂРѕРёР·РІРѕРґРёС‚РµР»СЊРЅРѕСЃС‚СЊ Рё СЌСЂРіРѕРЅРѕРјРёС‡РЅРѕСЃС‚СЊ РѕР±РѕСЂСѓРґРѕРІР°РЅРёСЏ.</p></div>
+    </div>
+  </section>
+
+  <section class="final-cta section-reveal" id="contacts">
+    <div class="container final-cta__inner glass">
+      <div><p class="eyebrow">РћР±СЃСѓРґРёС‚СЊ РѕСЃРЅР°С‰РµРЅРёРµ</p><h2>РќР°С‡РЅРёС‚Рµ СЃ РёРЅР¶РµРЅРµСЂРЅРѕРіРѕ СЂР°СЃС‡С‘С‚Р°, Р° РЅРµ СЃРѕ СЃРїРёСЃРєР° СЃР»СѓС‡Р°Р№РЅС‹С… РїРѕРєСѓРїРѕРє</h2></div>
+      <div class="final-cta__actions"><a class="button button--primary" href="tel:+78003010674">РџРѕР·РІРѕРЅРёС‚СЊ 8 800 301 0674</a><a class="button button--secondary" href="#equipment">РЎРјРѕС‚СЂРµС‚СЊ РѕР±РѕСЂСѓРґРѕРІР°РЅРёРµ</a></div>
+    </div>
+  </section>
+</main>
   <script src="./js/script.js?v=20260709-mobile-polish"></script>
 </body>
 </html>
