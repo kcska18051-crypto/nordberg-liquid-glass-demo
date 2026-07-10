@@ -17,6 +17,15 @@ function requireFile(path) {
   if (!existsSync(resolve(root, path))) failures.push(`missing asset: ${path}`);
 }
 
+function requireCssDeclarations(selector, declarations, label) {
+  const ruleStart = css.indexOf(`${selector} {`);
+  const ruleEnd = ruleStart < 0 ? -1 : css.indexOf('}', ruleStart);
+  const rule = ruleEnd < 0 ? '' : css.slice(ruleStart, ruleEnd);
+  for (const declaration of declarations) {
+    if (!rule.includes(declaration)) failures.push(`${label}: ${declaration}`);
+  }
+}
+
 requireText(html, '<main', 'semantic main landmark');
 requireText(html, 'data-menu-open', 'mobile menu trigger');
 requireText(css, ':root', 'CSS token layer');
@@ -32,6 +41,17 @@ for (const token of ['--ice:', '--surface:', '--ink:', '--brand:', '--cyan:', '-
 requireText(css, '@supports not ((backdrop-filter', 'glass fallback');
 requireText(css, '@media (prefers-reduced-motion: reduce)', 'reduced motion media query');
 requireText(css, 'min-height: 44px', 'mobile touch target');
+
+for (const [selector, display] of [
+  ['.solution-grid a', 'display: inline-flex'],
+  ['.product-card a', 'display: inline-flex'],
+  ['.mobile-drawer__panel a', 'display: flex'],
+]) {
+  requireCssDeclarations(selector, [display, 'min-height: 44px', 'align-items: center'], `touch target ${selector}`);
+}
+requireCssDeclarations('.button--primary', ['background: var(--brand-dark)'], 'primary action contrast');
+requireCssDeclarations('.estimate-options button[aria-pressed="true"]', ['background: var(--brand-dark)'], 'selected estimate contrast');
+requireCssDeclarations('.button:focus-visible, button:focus-visible, a:focus-visible', ['outline: 3px solid var(--brand-dark)'], 'focus contrast');
 
 for (const id of ['solutions', 'equipment', 'estimate', 'process', 'video', 'proof', 'contacts']) {
   requireText(html, `id="${id}"`, `section #${id}`);
