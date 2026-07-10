@@ -78,7 +78,6 @@ function requireFile(path) {
 
 requireText(html, '<main', 'semantic main landmark');
 requireText(html, 'data-menu-open', 'mobile menu trigger');
-requireText(html, 'Получить расчёт', 'primary conversion copy');
 requireText(css, ':root', 'CSS token layer');
 requireText(css, 'prefers-reduced-motion', 'reduced motion rules');
 requireText(script, 'IntersectionObserver', 'scroll reveal behavior');
@@ -142,6 +141,7 @@ for (const id of ['solutions', 'equipment', 'estimate', 'process', 'video', 'pro
   requireText(html, `id="${id}"`, `section #${id}`);
 }
 requireText(html, 'Оснастим автосервис под ключ', 'outcome-led hero');
+requireText(html, 'Получить расчёт', 'primary conversion copy');
 requireText(html, 'data-estimate-panel', 'demonstration estimate panel');
 requireText(html, 'Смотреть каталог', 'secondary catalog action');
 ```
@@ -201,7 +201,7 @@ Use this exact top-level structure inside `<body>`:
         </div>
       </div>
       <div class="hero-media">
-        <img src="images/hero-service-glass.webp" alt="Профессионально оснащённая зона автосервиса Nordberg">
+        <img src="images/hero-service-generated.png" alt="Профессионально оснащённая зона автосервиса Nordberg">
       </div>
     </div>
   </section>
